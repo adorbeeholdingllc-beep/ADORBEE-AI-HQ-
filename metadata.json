@@ -1,0 +1,10 @@
+{
+  "name": "ADORBEE AI HQ",
+  "description": "AI Workforce and Intelligence Layer of ADORBEE CONNECT with ATLAS AI CEO orchestration, AI employees, goals, tasks, approvals, and capability contracts.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
